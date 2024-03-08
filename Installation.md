@@ -51,3 +51,5 @@ Output
   -o    OUTPUT_FILE: Output file path (if it exists, it will be deleted first)
 ```
 <br>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
