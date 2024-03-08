@@ -8,7 +8,7 @@ Install via pip:
 pip install filtertext
 ```
 
-<p align="right">(<a href="#repository-container-header">back to top</a>)</p>
+<p align="right">(<a href="#wiki-content">back to top</a>)</p>
 
 <!-- USAGE EXAMPLES -->
 # Usage
@@ -29,7 +29,7 @@ In this folder, there is a script file `filter_text.py`.
 You can add this folder (`../Scripts` or `../bin`) to your **environment variables**,
 so you can run the script without navigating to the folder again.
 
-<p align="right">(<a href="#repository-container-header">back to top</a>)</p>
+<p align="right">(<a href="#wiki-content">back to top</a>)</p>
 
 ### Run the command line script
 
@@ -52,4 +52,4 @@ Output
 ```
 <br>
 
-<p align="right">(<a href="#repository-container-header">back to top</a>)</p>
+<p align="right">(<a href="#wiki-content">back to top</a>)</p>
