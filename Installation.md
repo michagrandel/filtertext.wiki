@@ -53,3 +53,19 @@ Output
 <br>
 
 <p align="right">(<a href="#wiki-content">back to top</a>)</p>
+
+## Python Library
+
+```python
+from filtertext import *
+
+file_path = "example.txt"
+remove_whitespace = RemoveWhitespaceLinesTextFilter.from_file(file_path)
+remove_whitespace.filter()
+
+print(remove_filter.text)
+```
+
+_For more examples, please refer to the [Documentation][doc-url]_
+
+<p align="right">(<a href="#wiki-content">back to top</a>)</p>
