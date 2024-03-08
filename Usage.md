@@ -54,6 +54,4 @@ remove_whitespace.filter()
 print(remove_filter.text)
 ```
 
-_For more examples, please refer to the [Documentation][doc-url]_
-
 <p align="right">(<a href="#wiki-content">back to top</a>)</p>
