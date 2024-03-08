@@ -11,7 +11,7 @@ To find the installation directory of that script, you can run this code:
 ```bash
 python -m site --user-base
 ```
-Inside of that folder, you will find a folder structure similar to `Python312\Scripts` or `Python312\bin`.
+Inside of that folder, you will find a folder structure similar to `Python312\Scripts` (Windows) or `Python312/bin` (Linux, Mac).
 In this folder, there is a script file `filter_text.py`.
 
 You can add this folder (`../Scripts` or `../bin`) to your **environment variables**,
